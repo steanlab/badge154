@@ -4,7 +4,13 @@
 
 **Language:** English · [Русский](README.ru.md)
 
-[![Release](https://img.shields.io/github/v/release/steanlab/badge154)](https://github.com/steanlab/badge154/releases) [![Licence: MIT (page and docs)](https://img.shields.io/badge/licence-MIT%20(page%20and%20docs)-blue)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/steanlab/badge154)](https://github.com/steanlab/badge154/releases) [![Licence: MIT (page and docs)](https://img.shields.io/badge/licence-MIT%20(page%20and%20docs)-blue)](LICENSE)[![Control page](https://img.shields.io/badge/Control%20page-open-brightgreen?logo=googlechrome&logoColor=white)](https://steanlab.github.io/badge154/)
+![Tags](https://img.shields.io/badge/Hanshow-Nebular%20154-lightgrey)
+![SoC](https://img.shields.io/badge/Telink-TLSR8359-orange)
+![Display](https://img.shields.io/badge/Display-1.54%22%20200x200%20BWRY-lightgrey)
+![WebBluetooth](https://img.shields.io/badge/Web%20Bluetooth-Chrome%20%2F%20Edge-4285F4?logo=googlechrome&logoColor=white)
+![NFC](https://img.shields.io/badge/NFC-tap%20%3D%20next%20slide-informational)
+![Flash](https://img.shields.io/badge/First%20flash-USB--UART%20wire-red)
 
 A standalone e-paper slideshow for the **Hanshow Nebular 154** electronic shelf labels (**Pro 154Q-N, Plus 154Q-N and 154R-N**; one firmware, tested on all three): 1.54", 200 x 200 px,
 black / white / yellow / red, Telink TLSR8359. The slides live in the flash of the tag and are uploaded from a phone or a
